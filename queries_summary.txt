@@ -1,0 +1,13 @@
+Task 3 Summary
+
+1. Displayed records using SELECT.
+2. Filtered records using WHERE.
+3. Sorted records using ORDER BY.
+4. Grouped data using GROUP BY.
+5. Calculated SUM, AVG, MAX, and MIN using aggregate functions.
+6. Used a subquery to retrieve records above average sales.
+7. Created a SQL VIEW for West region sales.
+8. Created an INDEX to improve query performance.
+
+Outcome:
+Developed practical SQL skills for querying, filtering, summarizing, and analyzing structured business data.
